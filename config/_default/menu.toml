@@ -8,17 +8,33 @@
 #newtab = true
 
 [[social]]
-    identifier = "github"
-    name       = "GitHub"
-    url        = "https://github.com/CaiJimmy/hugo-theme-stack"
+identifier = "gitlab"
+name = "Gitlab"
+url = "https://git.unistra.fr/lorry.engel"
 
     [social.params]
-        icon = "brand-github"
+    icon = "brand-gitlab"
 
 [[social]]
-    identifier = "twitter"
-    name       = "Twitter"
-    url        = "https://twitter.com"
+identifier = "linkedin"
+name = "LinkedIn"
+url = "https://www.linkedin.com/in/lorry-engel/"
 
     [social.params]
-        icon = "brand-twitter"
+    icon = "brand-linkedin"
+
+[[social]]
+identifier = "work"
+name = "IPCMS"
+url = "https://www.ipcms.fr/lorry-engel/"
+
+    [social.params]
+    icon = "briefcase"
+
+[[social]]
+identifier = "qrz"
+name = "QRZ"
+url = "https://www.qrz.com/db/F4LFI"
+
+    [social.params]
+    icon = "antenna"

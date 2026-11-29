@@ -1,0 +1,18 @@
+# Rename this file to languages.toml to enable multilingual support
+[en]
+    label     = "English"
+    direction = "ltr"
+    title     = "lengel67-en"
+    weight    = 1
+
+[fr]
+    label     = "Français"
+    direction = "ltr"
+    title     = "lengel67-fr"
+    weight    = 1
+
+[de]
+    label     = "Deutsch"
+    direction = "ltr"
+    title     = "lengel67-de"
+    weight    = 1
