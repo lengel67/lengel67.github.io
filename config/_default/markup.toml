@@ -24,10 +24,3 @@
     lineNos            = true
     lineNumbersInTable = true
     tabWidth           = 4
-
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.extensions]
-      [markup.goldmark.extensions.passthrough]
-        [markup.goldmark.extensions.passthrough.delimiters]
-          block = [['\[', '\]'], ['$$', '$$']]
