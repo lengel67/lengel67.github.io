@@ -1,18 +1,21 @@
 ---
-title: Template 06
+title: Modulations
 description:
 date: 2026-12-06
 draft : false
 slug: template061226
 image:
 categories:
-    - Divers
+    - Electronique
 tags:
-    - Divers
+    - Modulation
 weight: 1       
 ---
 
-# Titre du jour
+## Modulation d'amplitude
 
+## Modulation de fréquence
 
-## Biblio
+## Modulation de phase
+
+## ASK/PSK/FSK/...

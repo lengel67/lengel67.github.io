@@ -1,18 +1,70 @@
 ---
-title: Template 02
-description:
+title: Python
+description: 2026/12/02
 date: 2026-12-02
 draft : false
 slug: template021226
 image:
 categories:
-    - Divers
+    - Programmation
 tags:
-    - Divers
+    - Python
 weight: 1       
 ---
 
-# Titre du jour
+## Structures en Python
 
+### If-Then
 
-## Biblio
+```Python
+if condition:
+  #instructions
+```
+
+### If-Then-Else
+
+```Python
+if condition:
+  #instructions
+else:
+  #instructions
+```
+
+### Elif
+
+```Python
+if condition:
+  #instructions
+elif condition:
+  #instructions
+else :
+  #instructions
+```
+
+### Match
+
+```Python
+match expression:
+  case cas0:
+    #instructions
+  case cas1:
+    #instructions
+  case cas2:
+    #instructions
+  case _:   #default instructions
+    #instructions
+```
+
+### For
+
+```Python
+for :
+
+```
+
+### While
+
+```Python
+while condition:
+
+```

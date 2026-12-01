@@ -1,18 +1,15 @@
 ---
-title: Template 05
+title: Filtrage analogique (fonction de transfert)
 description:
 date: 2026-12-05
 draft : false
 slug: template051226
 image:
 categories:
-    - Divers
+    - Electronique
 tags:
-    - Divers
+    - Filtrage
 weight: 1       
 ---
 
-# Titre du jour
-
-
-## Biblio
+## Gabarits

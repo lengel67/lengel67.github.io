@@ -1,35 +1,78 @@
 ---
-title: 1 Jour 1 Article
-description: Ecrire chaque jour
+title: C
+description: 2026/12/01
 date: 2026-12-01
 draft : false
 slug: template011226
 image:
 categories:
-    - Divers
+    - Programmation
 tags:
     - C
 weight: 1     
 ---
 
-## Objectif
-
-Ecrire chaque jour du mois de décembre 2026 un article sur Hugo
-
-## Structures en C
-### Si-Alors
+## Structures de contrôle en C
+### If-Then
 ```C
-if(){
-
+if(condition){
+  //instructions
 }
 ```
-### Si-Alors-Sinon
+### If-Then-Else
 ```C
-if(){
-
+if(condition){
+  //instructions
 }else{
-
+  //instructions
 }
 ```
 
-## Biblio
+```C
+if(condition){
+  //instructions
+}else if(){
+  //instructions
+}else{
+  //instructions
+}
+```
+
+### Switch Case
+```C
+switch(condition){
+  case cas0:
+    //instructions
+    break;
+  case cas1:
+    //instructions
+    break;
+  case cas2:
+    //instructions
+    break;
+  default :
+    //instructions
+    break;
+}
+```
+
+### While
+```C
+while(condition){
+  //instructions
+}
+```
+
+### For
+```C
+for(){
+  //instructions
+}
+```
+
+### Do-While
+```C
+do{
+  //instructions
+}while(condition)
+```

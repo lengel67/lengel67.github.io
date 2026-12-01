@@ -1,18 +1,18 @@
 ---
-title: Template 04
+title: VHDL
 description:
 date: 2026-12-04
 draft : false
 slug: template041226
 image:
 categories:
-    - Divers
+    - Programmation
 tags:
-    - Divers
+    - VHDL
 weight: 1       
 ---
 
-# Titre du jour
+## Structures
 
 
-## Biblio
+## Librairie de composants en VHDL

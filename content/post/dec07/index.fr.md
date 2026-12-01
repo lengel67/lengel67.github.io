@@ -1,5 +1,5 @@
 ---
-title: Template 07
+title: Tubes à vide
 description:
 date: 2026-12-07
 draft : false
@@ -12,7 +12,10 @@ tags:
 weight: 1       
 ---
 
-# Titre du jour
+## Diode
 
+## Triode
 
-## Biblio
+## Tetrode
+
+## Pentode

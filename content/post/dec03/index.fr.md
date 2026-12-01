@@ -1,5 +1,5 @@
 ---
-title: Template 03
+title: Git
 description:
 date: 2026-12-03
 draft : false
@@ -8,11 +8,20 @@ image:
 categories:
     - Divers
 tags:
-    - Divers
+    - git
 weight: 1       
 ---
 
-# Titre du jour
+## git
 
+### Initialisation
 
-## Biblio
+### Add
+
+### Commit
+
+### Push/Pull/Fetch
+
+### Branch
+
+## Création clés SSH pour Github/Gitlab
