@@ -41,13 +41,13 @@ if(condition){
 ### Switch Case
 ```C
 switch(condition){
-  case cas0:
+  case cas0 :
     //instructions
     break;
-  case cas1:
+  case cas1 :
     //instructions
     break;
-  case cas2:
+  case cas2 :
     //instructions
     break;
   default :

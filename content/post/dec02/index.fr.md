@@ -37,6 +37,8 @@ if condition:
   #instructions
 elif condition:
   #instructions
+elif condition:
+  #instructions
 else :
   #instructions
 ```
@@ -58,13 +60,24 @@ match expression:
 ### For
 
 ```Python
-for :
-
+for in:
+  #instructions
 ```
 
 ### While
 
 ```Python
 while condition:
-
+  #instructions
 ```
+
+## Création d'environnement virtuel
+
+à faire
+
+## Liens
+
+- PEP8 : https://peps.python.org/pep-0008/
+- PEP257 : https://peps.python.org/pep-0257/
+- Ruff https://docs.astral.sh/ruff/
+- uv : https://docs.astral.sh/uv/
